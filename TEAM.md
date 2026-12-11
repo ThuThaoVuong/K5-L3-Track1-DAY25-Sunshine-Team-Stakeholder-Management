@@ -34,5 +34,5 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 ### NguyenAnhDuong-2A202604087
 
 - Công việc đã làm và phần bài phụ trách: Phụ trách phần kỹ thuật của nhóm (vai trò AI Engineer + Integration): đồng thiết kế AI team (Bài 3), định nghĩa tiêu chí đo chất lượng tóm tắt và kế hoạch đo 30 ngày (Bài 4), rà soát RACI/pitch để đúng quy tắc R–A, viết pitch cá nhân cho Admin/IT và chấm điểm Team Health cá nhân.
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `report/team/03-ai-team.md`, `report/team/04-team-health-growth.md`, `report/team/02-pitch-raci.md` (RACI), `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md` và các commit của Dương trên repo nhóm (xem `git log`).
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `report/team/03-ai-team.md`, `report/team/04-team-health-growth.md`, `report/team/02-pitch-raci.md` (RACI), `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md` và commit [`ae39210`] trên repo nhóm.
 - Điều đã học hoặc cách áp dụng vào dự án: Học cách tách người chuẩn bị đề xuất khỏi người có quyền quyết định trong RACI (mỗi dòng đúng một A, AI không là A), và dùng điểm Team Health để đổi thành việc đo được trong 30 ngày; áp dụng bằng cách đặt trách nhiệm cụ thể khi AI tóm tắt sai action item và đo tỷ lệ action item đúng theo tuần.
