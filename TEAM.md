@@ -1,16 +1,16 @@
 # Thông tin nhóm
 
-- Tên nhóm [điền]
-- Trưởng nhóm và tài khoản GitHub [điền]
-- Tên dự án, mô tả ngắn và giai đoạn hiện tại [điền]
-- Link repo chung của nhóm [điền]
+- Tên nhóm: Sunshine Note AI
+- Trưởng nhóm và tài khoản GitHub: Vương Thu Thảo (github: ThuThaoVuong)
+- Tên dự án, mô tả ngắn và giai đoạn hiện tại: AI gom và tóm tắt ghi chú (meeting / lớp học) – tự động trích action item, quyết định và người phụ trách. Giai đoạn hiện tại: Thử nghiệm (prototype + pilot nội bộ)
+- Link repo chung của nhóm: https://github.com/ThuThaoVuong/K5-L3-Track1-DAY25-Sunshine-Team-Stakeholder-Management
 
 ## Thành viên
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | [điền] | [điền] | Trưởng nhóm | [điền] |
-| 2 | [điền] | [điền] | [điền] | [điền] |
+| 1 | Vương Thu Thảo | 2A202603966 | Trưởng nhóm / PM + Business | Stakeholder matrix, Pitch + RACI, Team Health & Growth Plan, điều phối chung |
+| 2 | [Họ và tên 2] | [MSSV 2] | AI Engineer + Integration | Thiết kế AI team, kỹ thuật tóm tắt & đo chất lượng, hỗ trợ triển khai pilot và thu thập bằng chứng |
 
 ## Sử dụng AI
 

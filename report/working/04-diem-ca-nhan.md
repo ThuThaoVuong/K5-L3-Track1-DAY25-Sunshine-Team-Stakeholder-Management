@@ -4,4 +4,4 @@ Trong 5 phút, mỗi người chấm 1–5 cho cả bốn khía cạnh. Sau đó
 
 | Thành viên | Chất lượng AI | Tiến độ | Tinh thần team | Tốc độ ra sản phẩm | Ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| [điền] | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |
+| Vương Thu Thảo | 3 | 3 | 3 | 2 | AI tóm tắt ổn với ghi chú đơn giản nhưng còn sai trên case phức tạp; tốc độ từ sửa đến user dùng được còn chậm vì phải làm thủ công nhiều bước |

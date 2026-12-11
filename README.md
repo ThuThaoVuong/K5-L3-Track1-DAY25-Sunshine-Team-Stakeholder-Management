@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | Sunshine |
+| Dự án và việc AI hỗ trợ | AI gom và tóm tắt ghi chú từ meeting/lớp học, tự động trích action item, quyết định và người phụ trách |
+| Người dùng trực tiếp và người có quyền quyết định | Người dùng trực tiếp: sinh viên / nhân viên dùng thử. Người có quyền quyết định: Product Owner / Founder nhóm và Mentor / Giảng viên hướng dẫn |
+| Giai đoạn hiện tại | Thử nghiệm (prototype + pilot nội bộ) |
+| Vấn đề cần xử lý tiếp | Quyết định có mở pilot chính thức trong 3 tuần với 2 team/lớp hay không; thiếu người chịu trách nhiệm khi AI tóm tắt sai action item |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
