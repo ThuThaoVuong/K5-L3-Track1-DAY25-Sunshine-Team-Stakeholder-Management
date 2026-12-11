@@ -6,7 +6,7 @@
 
 | Khía cạnh | Điểm trung bình | Thấp – cao | Ghi chú / bằng chứng |
 | --- | --- | --- | --- |
-| Chất lượng AI | 3.5 (3, 4) | 3 – 4 | Tóm tắt được action item cơ bản nhưng còn bỏ sót hoặc sai ngữ cảnh trên buổi ghi chú phức tạp (~78% action item đúng trong 15 buổi thử nội bộ) |
+| Chất lượng AI | 3.5 (3, 4) | 3 – 4 | Tóm tắt được action item cơ bản nhưng còn bỏ sót hoặc sai ngữ cảnh trên buổi ghi chú phức tạp (chưa có bảng đo chính thức nên chưa nêu tỷ lệ; đo trong 30 ngày tới) |
 | Tiến độ | 3.0 (3, 3) | 3 – 3 | Hoàn thành prototype đúng hạn, nhưng đo lường có hệ thống và thu feedback còn chậm |
 | Tinh thần team | 3.5 (3, 4) | 3 – 4 | Hai người trao đổi thẳng; còn dè dặt khi nêu lỗi AI sớm vì sợ làm chậm tiến độ |
 | Tốc độ ra sản phẩm | 2.5 (2, 3) | 2 – 3 | Từ lúc sửa prompt/model đến lúc user pilot dùng được còn nhiều bước thủ công |

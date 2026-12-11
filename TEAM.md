@@ -19,7 +19,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
 | Grok (xAI) | Hỗ trợ soạn thảo nội dung các file báo cáo (stakeholder, pitch, RACI, AI team, Team Health), gợi ý cấu trúc và cách diễn đạt | Nhóm đọc lại toàn bộ nội dung, chỉnh sửa cho đúng thực tế dự án AI gom ghi chú, bổ sung số liệu và quyết định của nhóm trước khi commit |
-| Claude (Anthropic) | Rà soát bài theo RULES/RUBRIC (RACI, nhất quán số liệu, định dạng), hoàn thiện phần của thành viên 2 và chỉnh các file `report/` | Nhóm đối chiếu từng chỗ sửa với RUBRIC.md và tính lại điểm trung bình/khoảng thấp–cao bằng tay; AI không tự tạo số liệu đo, các số liệu 78% và 40–50% là số của nhóm |
+| Claude (Anthropic) | Rà soát bài theo RULES/RUBRIC (RACI, nhất quán số liệu, định dạng), hoàn thiện phần của thành viên 2 và chỉnh các file `report/` | Nhóm đối chiếu từng chỗ sửa với RUBRIC.md và tính lại điểm trung bình/khoảng thấp–cao bằng tay; các số liệu hiệu năng chưa có bảng đo gốc đã được bỏ, thay bằng kế hoạch đo trong pilot |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
